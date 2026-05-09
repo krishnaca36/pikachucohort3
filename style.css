@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;                 /*for the pikachu*/
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+section{
+    height: 95%;
+    width: 96%;
+    position: relative;
+    margin-left: 25px;
+    margin-top: 20px;
+    background: linear-gradient(90deg, #fcc509 60%, #fae8b5 60%);
+    border-radius: 15px;
+    overflow: hidden;
+}
+nav img{
+    width: 150px;
+}
+.ri-menu-line{
+    font-size: 40px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px;
+}
+
+.content{
+    margin-left: 100px;
+    margin-top: 30px;
+
+
+    
+}
+
+h4{
+    font-weight: 400;
+    letter-spacing: 5px;
+}
+h1{
+    font-size: 80px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+p{
+    font-size: 19px;
+    font-weight: 100;
+}
+
+#float{
+    position: absolute;
+    height: 80%;
+    top: 50%;
+    left: 60%;
+    transform: translate(-50%, -50%);
+}
+#ball{
+    position: absolute;
+    height: 30%;
+    top: 90%;
+    left: 10%;
+    transform: translate(-60%, -30%);
+    opacity: 0.3;
+    
+}
